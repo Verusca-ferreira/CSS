@@ -1,0 +1,133 @@
+* {
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+
+body {
+    background: #DEB887;
+}
+
+.site-header{
+
+        background-color: #BC8F8F;
+
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+    padding: 20px;
+}
+
+.brand {
+
+    color: #8B4513;
+
+
+
+}
+
+.main-nav ul {
+
+    list-style: none;
+    display: flex;
+    gap: 40px;
+
+}
+
+.main-nav a {
+    text-decoration: none;
+    color: #8B4513;
+ 
+
+}
+
+h2 {
+  font-family: 'Great Vibes', cursive;
+  font-size: 3rem;
+  font-weight: 400;
+  transform: translateY(-2px); /* pequeno ajuste visual */
+    text-align: center;
+
+}
+
+.hero .container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px; /* espaço entre texto e imagem */
+    padding: 40px 0;
+}
+
+.hero-image img {
+    width: 380px;   /* diminui a imagem */
+    height: auto;
+    border-radius: 8px; /* opcional: deixa mais bonito */
+    cursor: pointer;
+}
+
+
+
+
+
+.hero-content {
+
+    color: #A0522D;
+
+}
+
+.menu {
+    color: #A52A2A;
+
+}
+
+.about {
+
+    color: #8B4513;
+}
+
+
+.galeria {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+    padding: 20px;
+    transition: transform 0.3s;
+    cursor: pointer;
+}
+
+.galeria img:hover {
+    transform: scale(1.1);
+}
+
+
+
+
+.galeria img {
+    width: 200px;
+    border-radius: 30px;
+}
+
+
+
+.contact {
+    color: #A0522D;
+ 
+
+
+}
+
+.site-footer {
+
+    color: #A52A2A;
+    text-align: center;
+    background-color: #BC8F8F;
+
+
+}
